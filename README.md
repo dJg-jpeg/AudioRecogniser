@@ -2,7 +2,7 @@
 
 A desktop application that identifies a music track from a short audio fragment, entirely offline, with no cloud service or internet connection.
 
-This was my Bachelor's thesis project in Computer Engineering at Igor Sikorsky Kyiv Polytechnic Institute (2025). The full thesis with analysis is in [`docs/`](docs/), written in Ukrainian; an English abstract is included below.
+This was my Bachelor's thesis project in Computer Engineering at Igor Sikorsky Kyiv Polytechnic Institute (2025). The full thesis with analysis and the defence presentation are in [`docs/`](docs/), both in Ukrainian; an English abstract is included below.
 
 <!-- Add screenshots of the GUI here, for example:
 ![Main window](docs/screenshots/main_window.png)
@@ -46,7 +46,8 @@ audio file ──► preprocessing ──► sliding windows ──► feature v
 ├── run_tests.py        # Runs recognition on a test folder and prints a results table
 ├── requirements.txt
 ├── docs/
-│   └── thesis_uk.pdf   # Full thesis (Ukrainian)
+│   ├── thesis_uk.pdf        # Full thesis (Ukrainian)
+│   └── presentation_uk.pdf  # Defence slides (Ukrainian)
 ├── tracks/             # Your reference tracks (not included, see below)
 └── test_fragments/     # Short clips for testing (not included, see below)
 ```
@@ -61,8 +62,8 @@ Generated at runtime (not in the repository): `faiss_index.bin`, `faiss_meta.pkl
 - The packages in `requirements.txt`
 
 ```bash
-git clone https://github.com/dJg-jpeg/offline-music-recognizer.git
-cd offline-music-recognizer
+git clone https://github.com/dJg-jpeg/AudioRecogniser.git
+cd AudioRecogniser
 pip install -r requirements.txt
 ```
 
@@ -146,7 +147,7 @@ The system is reliable on clean and noisy recordings. Pitch, tempo and bandwidth
 **Title:** Computer system for music recognition (Комп'ютерна система розпізнавання музикального ряду)
 **Programme:** 123 Computer Engineering, Systems Programming and Specialized Computer Systems
 **Language:** Ukrainian, about 49 pages, 30 figures, 4 appendices
-**File:** [`docs/thesis_uk.pdf`](docs/thesis_uk.pdf)
+**Files:** [`docs/thesis_uk.pdf`](docs/thesis_uk.pdf) (full text), [`docs/presentation_uk.pdf`](docs/presentation_uk.pdf) (defence slides)
 
 **Abstract.** The thesis describes the design and implementation of a computer system that recognizes audio files from a short fragment and is delivered as a desktop application. The work covers an analysis of existing audio recognition systems and audio fingerprinting technologies, software requirements and architecture, algorithms for audio processing and spectral feature extraction, a vector database of tracks with a matching mechanism, a graphical user interface, and testing on an applied dataset with accuracy evaluation. Because recognition runs without an internet connection, the system can be adapted for mobile or embedded use.
 
