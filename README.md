@@ -4,10 +4,11 @@ A desktop application that identifies a music track from a short audio fragment,
 
 This was my Bachelor's thesis project in Computer Engineering at Igor Sikorsky Kyiv Polytechnic Institute (2025). The full thesis with analysis and the defence presentation are in [`docs/`](docs/), both in Ukrainian; an English abstract is included below.
 
-<!-- Add screenshots of the GUI here, for example:
-![Main window](docs/screenshots/main_window.png)
-![Spectrogram comparison](docs/screenshots/comparison.png)
--->
+![Recognition result with spectrogram](docs/screenshots/spectrogram_1.jpg)
+
+| Query vs. matched track | Waveform |
+|---|---|
+| ![Spectrogram comparison](docs/screenshots/spectrogram_2.jpg) | ![Waveform](docs/screenshots/waveform.jpg) |
 
 ## Features
 
