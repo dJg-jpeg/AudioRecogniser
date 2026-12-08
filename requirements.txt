@@ -1,0 +1,7 @@
+librosa
+faiss-cpu
+numpy
+scipy
+matplotlib
+soundfile
+tabulate

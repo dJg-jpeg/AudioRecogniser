@@ -1,0 +1,27 @@
+# Audio files (copyrighted music, not included)
+*.mp3
+*.wav
+*.flac
+tracks/*
+test_fragments/*
+test_variants/
+!tracks/.gitkeep
+!test_fragments/.gitkeep
+
+# Generated index
+faiss_index.bin
+faiss_meta.pkl
+
+# Logs
+*.log
+log_*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
